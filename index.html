@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TECNETT | Internet Fibra em Fortaleza dos Nogueiras</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;900&display=swap');
+        
+        body { font-family: 'Outfit', sans-serif; scroll-behavior: smooth; }
+
+        /* ESTRUTURA DO TOPO COM DESFOQUE E IMAGEM DO LINK */
+        .hero-container {
+            position: relative;
+            height: 100vh;
+            width: 100%;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .hero-bg-blur {
+            position: absolute;
+            inset: 0;
+            background-image: url('https://lh3.googleusercontent.com/d/1Yukvsa9ifNXhOD1fj9isGwssCecDZVe7');
+            background-size: cover;
+            background-position: center;
+            filter: blur(12px) brightness(0.7); 
+            transform: scale(1.1); 
+            z-index: -1;
+        }
+
+        .text-tecnett-yellow { color: #ffcc00; }
+        .text-tim-blue { color: #003399; }
+        .bg-tim-blue { background-color: #003399; }
+        .glass-nav { background: rgba(255, 255, 255, 0.9); backdrop-filter: blur(10px); }
+        
+        .card-hover:hover { transform: translateY(-10px); transition: 0.3s ease; }
+    </style>
+</head>
+<body class="bg-gray-50">
+
+    <nav class="fixed w-full z-50 glass-nav border-b border-gray-100 py-4">
+        <div class="max-w-7xl mx-auto px-6 flex justify-between items-center">
+            <div class="text-3xl font-black text-tim-blue tracking-tighter">TEC<span class="text-blue-500">NETT</span></div>
+            <div class="hidden md:flex space-x-8 font-bold text-gray-700 text-xs tracking-widest">
+                <a href="#inicio" class="hover:text-blue-600">INÍCIO</a>
+                <a href="#planos" class="hover:text-blue-600">PLANOS</a>
+                <a href="#segunda-via" class="hover:text-blue-600">2ª VIA</a>
+                <a href="#suporte" class="hover:text-blue-600">SUPORTE</a>
+            </div>
+            <a href="https://wa.me/5599981510999" class="bg-blue-600 text-white px-6 py-2 rounded-full font-bold text-sm shadow-lg">ASSINE JÁ</a>
+        </div>
+    </nav>
+
+    <section id="inicio" class="hero-container">
+        <div class="hero-bg-blur"></div>
+        <div class="relative z-10 max-w-4xl px-6 text-center">
+            <h1 class="text-4xl md:text-5xl font-black mb-6 leading-tight text-tecnett-yellow uppercase tracking-tight drop-shadow-2xl">
+                A FIBRA DE FORTALEZA DOS NOGUEIRAS
+            </h1>
+            <p class="text-lg md:text-xl mb-10 font-medium text-white drop-shadow-lg">
+                Conexão ultraveloz e estável com o atendimento regional que você conhece.
+            </p>
+            <div class="flex flex-col md:flex-row gap-4 justify-center">
+                <a href="#planos" class="bg-white text-blue-900 px-10 py-4 rounded-xl font-bold text-lg hover:bg-gray-100 transition shadow-xl">VER PLANOS</a>
+                <a href="#segunda-via" class="bg-blue-600 text-white px-10 py-4 rounded-xl font-bold text-lg hover:bg-blue-700 transition shadow-xl">MINHA TECNETT</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="planos" class="py-24 px-6 bg-white">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-4xl font-black text-blue-900 text-center mb-16 uppercase italic">Nossos Planos</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="card-hover border border-gray-100 p-10 rounded-[40px] shadow-xl text-center">
+                    <h3 class="text-xl font-bold text-blue-600 mb-4 tracking-tighter uppercase">Baser 300 Mega</h3>
+                    <div class="text-5xl font-black text-blue-900 mb-6">R$ 89<span class="text-xl">,90</span></div>
+                    <ul class="text-gray-500 space-y-4 mb-10 text-left">
+                        <li><i class="fas fa-check-circle text-blue-500 mr-2"></i> Wi-Fi 5G Grátis</li>
+                        <li><i class="fas fa-check-circle text-blue-500 mr-2"></i> 100% Fibra Óptica</li>
+                    </ul>
+                    <a href="https://wa.me/5599981510999" class="block w-full border-2 border-blue-900 text-blue-900 py-4 rounded-2xl font-bold">CONTRATAR</a>
+                </div>
+                <div class="card-hover bg-blue-900 p-10 rounded-[40px] shadow-2xl text-center text-white scale-105">
+                    <h3 class="text-xl font-bold text-blue-400 mb-4 tracking-tighter uppercase">Ultra 500 Mega</h3>
+                    <div class="text-5xl font-black mb-6 text-tecnett-yellow">R$ 119<span class="text-xl">,90</span></div>
+                    <ul class="text-blue-200 space-y-4 mb-10 text-left">
+                        <li><i class="fas fa-star text-yellow-400 mr-2"></i> Ideal para Streaming 4K</li>
+                        <li><i class="fas fa-check-circle text-blue-400 mr-2"></i> Instalação Prioritária</li>
+                    </ul>
+                    <a href="https://wa.me/5599981510999" class="block w-full bg-blue-500 text-white py-4 rounded-2xl font-bold">CONTRATAR AGORA</a>
+                </div>
+                <div class="card-hover border border-gray-100 p-10 rounded-[40px] shadow-xl text-center">
+                    <h3 class="text-xl font-bold text-blue-600 mb-4 tracking-tighter uppercase">Turbo 1 Giga</h3>
+                    <div class="text-5xl font-black text-blue-900 mb-6">R$ 199<span class="text-xl">,90</span></div>
+                    <ul class="text-gray-500 space-y-4 mb-10 text-left">
+                        <li><i class="fas fa-check-circle text-blue-500 mr-2"></i> Upload Turbinado</li>
+                        <li><i class="fas fa-check-circle text-blue-500 mr-2"></i> Suporte Business</li>
+                    </ul>
+                    <a href="https://wa.me/5599981510999" class="block w-full border-2 border-blue-900 text-blue-900 py-4 rounded-2xl font-bold">CONTRATAR</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="segunda-via" class="py-24 bg-blue-50 px-6">
+        <div class="max-w-4xl mx-auto bg-white p-12 rounded-[50px] shadow-2xl">
+            <div class="flex flex-col md:flex-row gap-12 items-center">
+                <div class="md:w-1/2">
+                    <h2 class="text-3xl font-black text-blue-900 mb-4 uppercase">Autoatendimento</h2>
+                    <p class="text-gray-600 mb-8">Pague sua fatura, baixe o boleto ou solicite o código PIX sem complicação.</p>
+                    <div class="space-y-4">
+                        <input type="text" placeholder="CPF ou CNPJ do Titular" class="w-full p-5 bg-gray-50 border rounded-2xl outline-none focus:ring-2 focus:ring-blue-600">
+                        <button class="w-full bg-blue-900 text-white py-5 rounded-2xl font-bold shadow-lg hover:bg-blue-800">ACESSAR FATURA</button>
+                    </div>
+                </div>
+                <div class="md:w-1/2 flex justify-center">
+                    <i class="fas fa-receipt text-9xl text-blue-100"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="suporte" class="py-24 px-6 bg-white">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-20 items-center">
+            <div>
+                <h2 class="text-4xl font-black text-blue-900 mb-6 uppercase italic">Suporte Técnico</h2>
+                <p class="text-lg text-gray-600 mb-10 text-sm">Conexão instável? Precisa de ajuda com o roteador? Fale com quem mora na sua cidade.</p>
+                <div class="grid grid-cols-1 gap-6">
+                    <div class="flex items-center gap-4 p-6 bg-gray-50 rounded-3xl text-sm">
+                        <i class="fab fa-whatsapp text-4xl text-green-500"></i>
+                        <div>
+                            <span class="block font-bold">WhatsApp Suporte</span>
+                            <span class="text-gray-500">+55 99 98151-0999</span>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-4 p-6 bg-gray-50 rounded-3xl text-sm">
+                        <i class="fas fa-map-pin text-4xl text-red-500"></i>
+                        <div>
+                            <span class="block font-bold">Sede Tecnett</span>
+                            <span class="text-gray-500 uppercase">Rua Sao Jorge, 100 - Fortaleza dos Nogueiras</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="bg-blue-900 rounded-[50px] p-12 text-white shadow-2xl">
+                <h4 class="text-2xl font-bold mb-6">Problemas com o sinal?</h4>
+                <p class="mb-8 opacity-80">Abra um chamado agora e nossa equipe irá até você.</p>
+                <a href="https://wa.me/5599981510999" class="block text-center bg-white text-blue-900 py-5 rounded-2xl font-black text-lg hover:bg-gray-100 transition">SOLICITAR TÉCNICO</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-gray-900 text-gray-400 py-20 px-6 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-3 gap-16 text-center md:text-left">
+            <div>
+                <h3 class="text-white text-3xl font-black mb-6 italic tracking-tighter uppercase">Tec<span class="text-blue-500">nett</span></h3>
+                <p class="text-xs leading-relaxed uppercase tracking-tighter">
+                    D da S Almeida & Cia Ltda<br>
+                    CNPJ: 38.257.797/0001-80<br>
+                    Fortaleza dos Nogueiras - MA
+                </p>
+            </div>
+            <div>
+                <h4 class="text-white font-bold mb-6 text-xs uppercase tracking-widest">Navegação</h4>
+                <ul class="space-y-3 text-sm">
+                    <li><a href="#inicio" class="hover:text-white transition">Início</a></li>
+                    <li><a href="#planos" class="hover:text-white transition">Planos</a></li>
+                    <li><a href="#segunda-via" class="hover:text-white transition">2ª Via</a></li>
+                    <li><a href="#suporte" class="hover:text-white transition">Suporte</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-white font-bold mb-6 text-xs uppercase tracking-widest">Siga a Tecnett</h4>
+                <div class="flex justify-center md:justify-start gap-6 text-2xl">
+                    <i class="fab fa-instagram hover:text-white cursor-pointer transition"></i>
+                    <i class="fab fa-facebook hover:text-white cursor-pointer transition"></i>
+                </div>
+            </div>
+        </div>
+        <div class="text-center mt-20 pt-8 border-t border-gray-800 text-xs uppercase tracking-widest">
+            © 2026 TECNETT - Fortaleza dos Nogueiras, MA.
+        </div>
+    </footer>
+
+    <a href="https://wa.me/5599981510999" class="fixed bottom-8 right-8 bg-green-500 text-white w-16 h-16 rounded-full flex items-center justify-center text-3xl shadow-2xl hover:scale-110 transition z-50">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+</body>
+</html>
